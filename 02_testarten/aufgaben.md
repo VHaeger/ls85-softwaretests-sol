@@ -20,7 +20,7 @@ Teste dein Vorwissen mit dem Forms-Quiz:
 
 ## Selbsteinschätzung – Vorher
 
-- [ ] 🟢 Ich kenne die verschiedenen Testarten bereits
+- [x] 🟢 Ich kenne die verschiedenen Testarten bereits
 - [ ] 🟡 Ich kenne manche Begriffe, aber nicht alle
 - [ ] 🔴 Das Thema ist mir neu
 
