@@ -76,12 +76,12 @@ Ein Team entwickelt einen einfachen Online-Webshop mit folgenden Komponenten:
 
 **a)** Nenne je ein Testbeispiel für jede Teststufe in diesem Webshop.
 
-| Teststufe | Konkretes Testbeispiel |
-|-----------|----------------------|
-| Unit-Test | |
-| Integrationstest | |
-| Systemtest | |
-| Abnahmetest | |
+| Teststufe         | Konkretes Testbeispiel                                    |
+|-------------------|-----------------------------------------------------------|
+| Unit-Test         |korrekte Preisberechnung bei preisberechnung.py            |
+| Integrationstest  |Test preisberechnung bei änderung im Warenkob              |
+| Systemtest        |Test des gesammten system vom Warentransfer zum Bestellen  |
+| Abnahmetest       |Gesamttest der funktionen durch Shopinhaber                |
 
 **b)** In `code/starter.py` findest du die Funktion `berechne_gesamtpreis()`.
 Schreibe einen einfachen manuellen Test (mit `print()`), der folgende Fälle prüft:

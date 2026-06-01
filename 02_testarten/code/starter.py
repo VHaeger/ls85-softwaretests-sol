@@ -46,6 +46,9 @@ def finde_guenstigsten_artikel(artikel: List[Dict]) -> Dict:
 
 # ============================================================
 # Aufgabe 2b) – Manuelle Tests mit print()
+print(berechne_gesamtpreis([{"name": "Maus", "preis": 19.99, "menge": 2}], 0))
+print(berechne_gesamtpreis([{"name": "Maus", "preis": 19.99, "menge": 2}], 10))
+print(berechne_gesamtpreis([], 0))
 # ============================================================
 
 if __name__ == "__main__":
