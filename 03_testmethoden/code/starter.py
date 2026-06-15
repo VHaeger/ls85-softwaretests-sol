@@ -36,6 +36,13 @@ def authentifiziere_benutzer(benutzername: str, passwort: str) -> bool:
     gueltige_benutzer = {"admin": "geheim123", "testuser": "passwort1"}
     return gueltige_benutzer.get(benutzername) == passwort
 
+print(authentifiziere_benutzer('admin', 'geheim123'))
+print(authentifiziere_benutzer('Tom', 'Passwort'))
+print(authentifiziere_benutzer('Brauer', 'Passwor'))
+print(authentifiziere_benutzer('0123456789abcdefghijklmn', 'Passwort'))
+print(authentifiziere_benutzer('T_B_C_D_T_BTBTBT', 'Passwort'))
+print(authentifiziere_benutzer('T+B+C+D+T+BTBTBT', 'Passwort'))
+print(authentifiziere_benutzer('admin', 'Passw_/('))
 
 # Aufgabe 1b) – Führe deine Testfälle hier aus:
 if __name__ == "__main__":

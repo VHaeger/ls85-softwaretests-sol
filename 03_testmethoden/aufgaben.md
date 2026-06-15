@@ -95,15 +95,26 @@ arbeite nur mit der Schnittstellenbeschreibung:
 **a)** Erstelle eine Testtabelle mit mindestens 6 Black-Box-Testfällen:
 
 | TC-Nr | Eingabe (User/PW) | Erwartete Ausgabe | Kategorie |
-|-------|-------------------|------------------|-----------|
-| TC01 | admin / geheim123 | True | Gültiger Login |
-| TC02 | | | |
-| TC03 | | | |
-| ... | | | |
+|-------|-------------------|-------------------|-----------|
+| TC01  | admin / geheim123 | True              | Gültiger Login |
+| TC02  | Tom / Passwort    | False             ||
+| TC03  | Brauer / Passwor  | False             ||
+| TC04  | 0123456789abcdefghijklmn / Passwort | False ||
+| TC05  | T_B_C_D_T_BTBTBT / Passwort | False ||
+| TC06  | T+B+C+D+T+BTBTBT / Passwort | False ||
+| TC07  | admin / Passw_/(  | False             ||
 
 **b)** Führe deine Testfälle aus, indem du die Funktion in `starter.py` aufrufst.
 Welche Testfälle schlagen fehl? Dokumentiere die Ergebnisse.
 
+| Test  | erwartung  | Ergebniss |
+|-------|------------|-----------|
+| TC02  | false      | false     |
+| TC03  | false      | false     |
+| TC04  | false      | false     |
+| TC05  | true       | false     |
+| TC06  | false      | false     |
+| TC07  | true       | false     |
 ---
 
 ## Aufgabe 2 – White-Box-Test: Coverage 🟡
