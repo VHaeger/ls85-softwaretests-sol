@@ -95,14 +95,14 @@ Schreibe einen einfachen manuellen Test (mit `print()`), der folgende Fälle pr�
 
 Ordne die folgenden Testszenarien zu:
 
-| Testszenario | Funktional | Nicht-funktional |
-|-------------|-----------|-----------------|
-| Login mit korrekten Zugangsdaten klappt | | |
-| Seite lädt in unter 2 Sekunden | | |
-| Bestellung wird korrekt in der Datenbank gespeichert | | |
-| System ist bei 1000 gleichzeitigen Nutzern stabil | | |
-| Passwort-Reset-Mail wird verschickt | | |
-| Alle Texte sind auf Deutsch (Lokalisierung) | | |
+| Testszenario                                          | Funktional | Nicht-funktional |
+|-------------------------------------------------------|------------|------------------|
+| Login mit korrekten Zugangsdaten klappt               |x           |                  |
+| Seite lädt in unter 2 Sekunden                        |            |x                 |
+| Bestellung wird korrekt in der Datenbank gespeichert  |x           |                  |
+| System ist bei 1000 gleichzeitigen Nutzern stabil     |            |x                 |
+| Passwort-Reset-Mail wird verschickt                   |x           |                  |
+| Alle Texte sind auf Deutsch (Lokalisierung)           |x           |                  |
 
 ---
 
