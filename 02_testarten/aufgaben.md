@@ -114,9 +114,13 @@ Jetzt soll eine neue Funktion "Mengenrabatt" (ab 10 Stück = 5 % extra Rabatt) h
 
 **a)** Was ist ein Regressionstest? Erkläre mit eigenen Worten.
 
+    - Ein regressionstest ist ein Test welcher sicherstellt das alte Funktionen bei neuen Codeänderungen intakt bleiben
+
 **b)** Welche bestehenden Tests müssten nach der Änderung als Regressionstests erneut ausgeführt werden? Liste mindestens 3 auf.
 
 **c)** Warum ist das automatisierte Ausführen von Regressionstests besonders wertvoll?
+
+    - Die automatisierung von Regressionstests ist sehr wertvoll da sie sehr viel Zeit sparrt
 
 ---
 
