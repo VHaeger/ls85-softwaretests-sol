@@ -137,9 +137,17 @@ Das Entwicklungsteam hat folgende Testmaßnahmen geplant:
 
 **(a)** Ordnen Sie diese drei Maßnahmen den Teststufen im V-Modell zu. *(3 Punkte)*
 
+    - Unit-Tests
+    - Integrationstest
+    - Abnahmetest
+
 **(b)** Nennen Sie eine weitere Teststufe, die im Plan fehlt, und beschreiben Sie, was dort getestet werden sollte. *(3 Punkte)*
 
+    - Systemtest - Im Systemtest wird die funktionalität des gesamten System getestet.
+
 **(c)** Das HR-Team meldet beim Abnahmetest, dass Urlaubstage falsch berechnet werden. Auf welcher Teststufe hätte dieser Fehler idealerweise gefunden werden sollen? Begründen Sie. *(4 Punkte)*
+
+    - Dieser Fehler hätte auf Unit Test ebene gefunden werden müssen da das man die Berechnung der Urlaubstage mit Mock-Daten durchführen kann um Fehler in der Berechnung zu erkennen
 
 ---
 
