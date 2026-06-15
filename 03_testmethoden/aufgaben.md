@@ -20,7 +20,7 @@ Teste dein Vorwissen mit dem Forms-Quiz:
 
 ## Selbsteinschätzung – Vorher
 
-- [ ] 🟢 Ich kenne Black-Box und White-Box-Tests
+- [ x ] 🟢 Ich kenne Black-Box und White-Box-Tests
 - [ ] 🟡 Ich habe von diesen Begriffen gehört, bin aber unsicher
 - [ ] 🔴 Diese Methoden sind mir unbekannt
 
@@ -56,18 +56,21 @@ ob bestimmte Codeabschnitte durchlaufen werden. Ziel ist eine möglichst hohe **
 
 **a)** Erkläre in eigenen Worten (ohne Nachschauen):
 - Was ist der grundlegende Unterschied zwischen Black-Box- und White-Box-Test?
+    Bei Whitebox kennt der Tester den Code der Software bei Black box kennt er diesen nicht
 - Welche Frage stellt der Tester beim Black-Box-Test?
+    Passen die ausgegebenen zu den eingegebenen Werte
 - Welche Frage stellt der Tester beim White-Box-Test?
+    Fuktionieren alle möglichen Programmabläufe fehlerfrei
 
 **b)** Ordne die folgenden Situationen zu (Black-Box oder White-Box):
 
-| Situation | Methode |
-|-----------|---------|
-| Ein Kunde testet, ob er sich einloggen kann | |
-| Ein Entwickler prüft, ob alle if-Zweige durchlaufen werden | |
-| Ein Tester gibt verschiedene Passwörter ein und schaut, was passiert | |
-| Ein Entwickler misst die Testabdeckung (Coverage) | |
-| Ein externes Testteam prüft das System gegen die Spezifikation | |
+| Situation                                                             | Methode |
+|-----------------------------------------------------------------------|---------|
+| Ein Kunde testet, ob er sich einloggen kann                           | |
+| Ein Entwickler prüft, ob alle if-Zweige durchlaufen werden            | |
+| Ein Tester gibt verschiedene Passwörter ein und schaut, was passiert  | |
+| Ein Entwickler misst die Testabdeckung (Coverage)                     | |
+| Ein externes Testteam prüft das System gegen die Spezifikation        | |
 
 **c)** Erkläre in einem Satz, warum es sinnvoll ist, beide Methoden zu kombinieren.
 
