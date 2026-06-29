@@ -92,7 +92,15 @@ def kategorisiere_bestellung(betrag: float, ist_neukunde: bool, gutscheincode: s
 if __name__ == "__main__":
     print("\n=== Aufgabe 2 – White-Box Coverage: kategorisiere_bestellung ===")
 
-    # TODO: Ergänze Testfälle für vollständige Statement Coverage
-    # TODO: Ergänze weitere Testfälle für vollständige Branch Coverage
+    # es braucht mindestens 4 Testfälle und jede Anweisung einmal auszuführen
+    # Anweisung
+    print(kategorisiere_bestellung(-10, False, "")) # -> UNGUELTIG
+    print(kategorisiere_bestellung(600, True, "")) # -> EXPRESS
+    print(kategorisiere_bestellung(600, False, "")) # -> PRIORITAET
+    print(kategorisiere_bestellung(100, False, "VIP2024")) # -> HOCH
 
-    # Halte fest, welche Zeilen von welchem Testfall abgedeckt werden.
+    # branch
+    print(kategorisiere_bestellung(100, True, "")) # -> HOCH
+    print(kategorisiere_bestellung(100, False, "")) # -> NORMAL
+    print(kategorisiere_bestellung(600, True, "VIP2024")) # -> EXPRESS
+    # Es muss mehr Testfälle für Zweige geben, da sonst nicht alle Zweige abgedeckt werden.

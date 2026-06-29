@@ -19,3 +19,57 @@ b
 
 c
     Es ist sinnvol Black-box und White-box zu kombinieren da beide einen anderen Blickwinkel auf das Programm liefern. Da bei beiden unterschieliche Aktionen durchgeführt werden können.
+
+
+Aufgabe 2 a
+
+                           +------------------+
+                           |      Start       |
+                           +------------------+
+                                     |
+                                     v
+                         +----------------------+
+                         | betrag <= 0 ?        |
+                         +----------------------+
+                          | Ja             | Nein
+                          v                v
+                +----------------+   +----------------------+
+                | return          |   | ist_neukunde ?      |
+                | "UNGUELTIG"     |   +----------------------+
+                +----------------+      | Ja           | Nein
+                                        v              v
+                              +---------------+   +----------------+
+                              | prioritaet =  |   | prioritaet =   |
+                              | "HOCH"        |   | "NORMAL"       |
+                              +---------------+   +----------------+
+                                       \            /
+                                        \          /
+                                         v        v
+                                 +------------------------+
+                                 | gutscheincode ==       |
+                                 | "VIP2024" ?            |
+                                 +------------------------+
+                                   | Ja             | Nein
+                                   v                |
+                           +----------------+        |
+                           | prioritaet =   |        |
+                           | "HOCH"         |        |
+                           +----------------+        |
+                                   \                /
+                                    \              /
+                                     v            v
+                             +----------------------+
+                             | betrag >= 500 ?      |
+                             +----------------------+
+                              | Ja             | Nein
+                              v                v
+                    +----------------------+   +------------------+
+                    | prioritaet ==        |   | return           |
+                    | "HOCH" ?             |   | prioritaet       |
+                    +----------------------+   +------------------+
+                      | Ja            | Nein
+                      v               v
+            +----------------+   +-------------------+
+            | return         |   | return            |
+            | "EXPRESS"      |   | "PRIORITAET"      |
+            +----------------+   +-------------------+
