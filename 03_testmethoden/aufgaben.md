@@ -138,14 +138,14 @@ Warum sind das mehr als bei Statement Coverage?
 
 Fülle die Tabelle aus:
 
-| Merkmal | Black-Box | White-Box |
-|---------|-----------|-----------|
-| Codekenntnis notwendig? | | |
-| Aus wessen Perspektive? | | |
-| Was wird geprüft? | | |
-| Typische Werkzeuge | | |
-| Vorteil | | |
-| Nachteil | | |
+| Merkmal                   | Black-Box                             | White-Box                         |
+|---------------------------|---------------------------------------|-----------------------------------|
+| Codekenntnis notwendig?   | Nein                                  | Ja                                |
+| Aus wessen Perspektive?   | Benutzer                              | Entwickler                        |
+| Was wird geprüft?         | Verhalten                             | Interne Struktur                  |
+| Typische Werkzeuge        | Testfälle, Spezifikation              | Debugging-Tools, Coverage-Analyse |
+| Vorteil                   | Unabhängig von der Implementierung    | Bessere Testabdeckung             |
+| Nachteil                  | mögliche Unvollständigkeit            | hoher Aufwand                     |
 
 ---
 
